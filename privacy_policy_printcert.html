@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Print Host Certificates – Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 760px; margin: 0 auto; padding: 24px; background: #E0F2F1; }
+  .card { background: #fff; border-radius: 16px; padding: 28px 32px; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+  h1 { color: #00695C; margin-top: 0; }
+  h2 { color: #00796B; font-size: 1.15em; margin-top: 1.6em; }
+  .updated { color: #777; font-size: .9em; }
+  .highlight { background: #E0F2F1; border-left: 4px solid #00796B; padding: 12px 16px; border-radius: 8px; }
+  code { background: #f3f3f3; padding: 1px 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Print Host Certificates – Privacy Policy</h1>
+  <p class="updated">Last updated: December 21, 2026</p>
+
+  <p>This policy applies to the Android app <strong>Print Host Certificates</strong> (package <code>com.sslcheck.printcert</code>), published by <strong>EasyLife</strong> ("we", "us").</p>
+
+  <div class="highlight">
+    <strong>In short:</strong> we do not collect, store, sell or share any personal data. The app has no accounts, no ads and no analytics. Everything you inspect stays on your device unless you choose to share it.
+  </div>
+
+  <h2>What the app does</h2>
+  <p>When you enter a host name, IP address or URL and tap <em>Inspect</em>, the app connects directly from your device to that server to read its TLS certificates, supported TLS versions and cipher suites, and HTTP response headers. It also asks DNS servers about that host. These connections are needed for the app to work and only happen when you ask for them.</p>
+
+  <h2>Network requests the app makes on your behalf</h2>
+  <ul>
+    <li><strong>The server you inspect</strong> – TLS and HTTPS connections to the host and port you enter (and plain HTTP on port 80 to check for a redirect). That server sees your device's IP address, as with any visit.</li>
+    <li><strong>DNS resolvers</strong> – the host name is looked up using your network's DNS servers. If they don't answer, the app falls back to public resolvers (Cloudflare 1.1.1.1 and Google 8.8.8.8).</li>
+    <li><strong>Team Cymru IP-to-ASN service</strong> (in the "DNS &amp; IP" tab) – the inspected server's IP addresses are looked up over DNS to show which network owns them.</li>
+  </ul>
+  <p>We do not run any server, and no information is sent to us.</p>
+
+  <h2>Information stored on your device</h2>
+  <p>The app saves up to eight recently inspected host names so you can repeat a check with one tap. This list stays on your device and is removed when you uninstall the app or clear its data.</p>
+
+  <h2>Sharing, copying and printing</h2>
+  <p>Reports and certificates (PEM) are shared, copied or printed only when you tap those buttons, and only to the app or printer you choose.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><code>INTERNET</code> – to connect to the servers you inspect.</li>
+    <li><code>ACCESS_NETWORK_STATE</code> – to show your connection type and your network's DNS servers in the report.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is a technical tool for developers and IT professionals and is not directed at children under 13. It does not knowingly collect any information from anyone.</p>
+
+  <h2>Security</h2>
+  <p>The app never disables certificate checking. Certificates are validated with Android's built-in trust store, and invalid certificates are reported as problems, not accepted.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update the date above. If the app ever starts collecting data, this policy and the Play Store data safety section will be updated first.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:shashidhar503@gmail.com">shashidhar503@gmail.com</a>.</p>
+</div>
+</body>
+</html>
